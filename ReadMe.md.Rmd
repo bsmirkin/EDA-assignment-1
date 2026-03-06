@@ -1,0 +1,15 @@
+---
+title: "Exploratory Data Analysis assignment 1"
+author: "Brian Mirkin"
+date: "2026-03-06"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+This project is the first assignment of the Coursera Exploratory Data Analysis
+course.
+
+The course is available at https://www.coursera.org/learn/exploratory-data-analysis/home/module/1
